@@ -1,0 +1,6 @@
+knowledge/
+storage/
+.env
+__pycache__/
+.venv/
+venv/
