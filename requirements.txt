@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-openai
+chromadb
+sentence-transformers
+openai
+flask
+python-dotenv
+pypdf
+tiktoken
+torchvision
